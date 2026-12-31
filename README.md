@@ -8,6 +8,8 @@
 
 [Watch the promo video](assets/promo.mp4)
 
+**[Live demo](https://synthetic-data-factory-gamma.vercel.app)**
+
 ## Features
 
 - Pipelines as a graph of steps that is also a TOML file you can review in git
