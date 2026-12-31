@@ -6,6 +6,8 @@
 
 > The demo uses a simulated provider, not an AI model, and its output is marked as such.
 
+[Watch the promo video](assets/promo.mp4)
+
 ## Features
 
 - Pipelines as a graph of steps that is also a TOML file you can review in git
@@ -20,10 +22,22 @@
 <img src="assets/screen-2.png" width="410" alt="Cost estimate before a run">
 </p>
 
+| | | |
+|---|---|---|
+| <img src="assets/previews/preview-1.png" alt="Synthetic Data Factory preview 1" /> | <img src="assets/previews/preview-2.png" alt="Synthetic Data Factory preview 2" /> | <img src="assets/previews/preview-3.png" alt="Synthetic Data Factory preview 3" /> |
+| <img src="assets/previews/preview-4.png" alt="Synthetic Data Factory preview 4" /> | <img src="assets/previews/preview-5.png" alt="Synthetic Data Factory preview 5" /> | <img src="assets/previews/preview-6.png" alt="Synthetic Data Factory preview 6" /> |
+
 ## Stack
 
 Rust, WebAssembly.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The code is in a private repository.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
